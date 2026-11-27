@@ -16,7 +16,9 @@ const SITE_CONFIG = {
   gallery: [
     { src: "images/gym-floor-yellow-wall.webp", alt: "Training floor with yellow walls and a brick pillar" },
     { src: "images/training-area.webp", alt: "Plate-loaded machines and mirrors in the training area" },
-    { src: "images/gym-entrance.webp", alt: "Gym entrance with yellow shelves and a supplement tub on the floor" }
+    { src: "images/gym-entrance.webp", alt: "Gym entrance with yellow shelves and a supplement tub on the floor" },
+    // { src: "images/gym-entrance.webp", alt: "Gym entrance with yellow shelves and a supplement tub on the floor" }
+    // { src: "images/gym-entrance.webp", alt: "Gym entrance with yellow shelves and a supplement tub on the floor" }
   ],
 
   // The sections below stay hidden until you add real items. Nothing is invented.
@@ -32,8 +34,8 @@ const SITE_CONFIG = {
   products: [],
   // pricing: [{ plan: "Monthly", price: "₹0000", details: ["Gym access", "Another benefit"] }]
   pricing: [
-    { plan: "Monthly", price: "₹1,000 – ₹2,000", details: ["Per month"] },
-    { plan: "Monthly or quarterly", price: "₹3,500 – ₹8,000", details: ["Per month", "Or ₹8,500 – ₹13,800 per quarter"] }
+    { plan: "Monthly", price: "₹700 – ₹1,000", details: ["Per month"] },
+    { plan: "3 Month or quarterly", price: "₹3,500 – ₹8,000", details: ["Per month", "Or ₹8,500 – ₹13,800 per quarter"] }
   ],
   pricingNote: "These are price ranges. Call or WhatsApp to confirm the exact fee.",
   // testimonials: [{ name: "Member name", text: "Their real review." }]
